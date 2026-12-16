@@ -269,3 +269,5 @@ Windows / Linux / macOS 三平台适配（macOS 日常验证，其余经单元�
 <div align="center">
   <sub>MIT License · Built for the <a href="https://github.com/deepseek-ai/deepseek-harness">DeepSeek Harness</a> ecosystem · 在 <a href="https://github.com/topics/dsh-better-sidebar">topic dsh-better-sidebar</a> 发现更多生态插件</sub>
 </div>
+
+如果你觉得这个项目有用，欢迎在 [GitHub](https://github.com/snorlax-143/DSH-better-sidebar) 点个 **Star**。

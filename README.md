@@ -269,3 +269,5 @@ QQ group: 577011007
 <div align="center">
   <sub>MIT License · Built for the <a href="https://github.com/deepseek-ai/deepseek-harness">DeepSeek Harness</a> ecosystem · discover more plugins under <a href="https://github.com/topics/dsh-better-sidebar">topic dsh-better-sidebar</a></sub>
 </div>
+
+If you find this project useful, consider giving it a **Star** on [GitHub](https://github.com/snorlax-143/DSH-better-sidebar).
